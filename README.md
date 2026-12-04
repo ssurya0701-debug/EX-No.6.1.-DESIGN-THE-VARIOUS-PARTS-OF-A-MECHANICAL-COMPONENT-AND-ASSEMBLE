@@ -41,20 +41,15 @@ STEP-7: Use the Move option to adjust components if they do not fit properly, an
 
 ## INPUT: 
 
-#### LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413513-8fa5b9db-0546-49d0-ad4c-230b22984d3c.png)
 
-#### BASE PLATE  
-![image](https://user-images.githubusercontent.com/113594316/199413545-3b2fd515-6e27-4d28-9da3-c9ce20cb2a42.png)
-
-#### GEAR LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413566-05708531-fc78-44c9-ab98-4f8a9066d318.png)
-
-#### FINGER
-![image](https://user-images.githubusercontent.com/113594316/199413594-5de9578e-5800-4e69-8c76-6a5749e31805.png)
 
 #### ASSEMBLED VIEW
 ![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
+<img width="1297" height="687" alt="image" src="https://github.com/user-attachments/assets/78929ea7-98d8-467e-8bc3-09d35954b3cd" />
+
+
+<img width="1103" height="628" alt="image" src="https://github.com/user-attachments/assets/36a6c24c-6f50-421e-be43-4b5841d457e4" />
+
 
 ## OUTPUT:
 <img width="1130" height="803" alt="Screenshot 2026-12-04 152235" src="https://github.com/user-attachments/assets/118d76fd-8efc-4647-9310-b92fc4fa8099" />
